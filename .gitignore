@@ -1,0 +1,19 @@
+# Środowisko wirtualne
+venv/
+
+# Pliki cache Pythona
+__pycache__/
+*.pyc
+
+# Plik bazy danych
+inventory.db
+
+# Pliki systemowe macOS
+.DS_Store
+
+# Wrażliwe dane uwierzytelniające
+credentials.json
+
+# Pliki tymczasowe i testowe
+test.jpg
+example.txt
